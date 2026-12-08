@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 15-11-2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,38 +11,70 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Autodesk Fusion 360 and create a new design.
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+2. Click on Create Sketch and select the XY Plane to start drawing
+<img width="862" height="455" alt="image" src="https://github.com/user-attachments/assets/da399848-a483-41ab-b809-1cc353d76754" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Draw a vertical construction line to represent the centre axis ofthewine glass. This axis
+will be used forthe Revolve operation.
+<img width="867" height="415" alt="image" src="https://github.com/user-attachments/assets/fa91d141-77f9-4417-8017-c05dacdbf7c3" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+4. Using the Line tool, draw the half-sectional profile of the wine glass, starting from the
+base and moving upwards to form the stem and bowl. Follow the shape shown in the
+reference drawing.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. From that centre, draw two concentric circles using the Center Diameter Circle. Set their
+radii to 2.113 and 2.261 , leaving a 0.148 gap between them.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+6. Applythe dimensions to the sketch according to the reference drawing, including the
+overall height of 3.520 inches and the other given measurements. Make sure the profile is
+closed properly
+<img width="590" height="485" alt="image" src="https://github.com/user-attachments/assets/086366d7-0a46-48ce-afc2-38edc547afa8" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7. Click on Finish Sketch to complete the 2D profile.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+8. Go to the Solid workspace and select Create Revolve
 
-7.Use extrude option to convert 3D model from sketch
+<img width="576" height="640" alt="image" src="https://github.com/user-attachments/assets/9b80a570-7caa-43bc-a913-6bebb409af05" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+9. Select the closed sectional profile as the Profile and select the vertical construction line
+as the Axis
+<img width="341" height="242" alt="image" src="https://github.com/user-attachments/assets/b87479d2-73d7-4806-b7d4-0e5ce242354a" />
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+10. Set the Revolve angle to 3600 and keep the operation as New Body. Click 0K to create
+the 3D wine glass.
+
+11. Check the completed model and make sure the bowl, narrow stem and circular base
+are property formed.
+
+12. Finally save the component.
+
+13. Switch to the Drawing workspace and select the option to create a new drawing from
+the completed design.
+
+14. Choose the required drawing sheet size and place the base view of the model on the
+sheet.
+
+15. Select the Projected View tool and click on the base view to generate the required
+orthographic projections.
+
+16. Move the projected views to their proper positions to obtain the front, top and side
+views of the model.
+
+17. Adjust the spacing and alignment of the projected views so that they are clearly visible
+on the drawing sheet.
+
+18. Add the necessary dimensions using the Dimension tool wherever required
 
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="880" height="471" alt="image" src="https://github.com/user-attachments/assets/409d2092-80e1-4a73-a430-86ab8e445b55" />
 
+<img width="873" height="610" alt="image" src="https://github.com/user-attachments/assets/8693e09b-e8f0-483d-a8fe-493c87263bb8" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
